@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Weekly Newsletter</title>
+    <!--[if mso]>
+    <style type="text/css">
+        body, table, td {font-family: Arial, Helvetica, sans-serif !important;}
+    </style>
+    <![endif]-->
+</head>
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Arial, sans-serif; background-color: #f4f6f8; padding: 20px;">
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);">
+
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 30px; text-align: center;">
+            <h1 style="margin: 0; color: #ffffff; font-size: 32px; font-weight: 700; letter-spacing: -0.5px;">AI Weekly</h1>
+            <p style="margin: 10px 0 0 0; color: rgba(255, 255, 255, 0.9); font-size: 16px;">Week of {{WEEK_OF}}</p>
+        </div>
+
+        <!-- Intro Section -->
+        <div style="padding: 30px;">
+            <div style="margin-bottom: 30px;">
+                <h2 style="margin: 0 0 15px 0; color: #2d3748; font-size: 22px; font-weight: 600;">👋 This Week in AI</h2>
+                <div style="color: #4a5568; line-height: 1.7; font-size: 16px;">
+                    {{INTRO}}
+                </div>
+            </div>
+
+            <!-- News Sections -->
+            {{SECTIONS}}
+
+            <!-- Divider -->
+            <div style="border-top: 1px solid #e2e8f0; margin: 40px 0;"></div>
+
+            <!-- Footer -->
+            <div style="text-align: center; color: #718096; font-size: 14px; line-height: 1.6;">
+                <p style="margin: 0 0 10px 0;">You received this email because you subscribed to <strong>AI Weekly</strong>.</p>
+                <p style="margin: 0;">
+                    <a href="{{UNSUBSCRIBE_URL}}" style="color: #667eea; text-decoration: none; font-weight: 500;">Unsubscribe</a>
+                    &nbsp;&bull;&nbsp;
+                    <a href="{{ARCHIVE_URL}}" style="color: #667eea; text-decoration: none; font-weight: 500;">View Archive</a>
+                </p>
+                <p style="margin: 20px 0 0 0; font-size: 12px; color: #a0aec0;">© {{YEAR}} AI Weekly. All rights reserved.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
